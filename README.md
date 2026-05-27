@@ -1,4 +1,4 @@
-# Hey there, I'm IqbalAzhari24! 👋
+# Hey there, I'm Iqbal Azhari! 👋
 
 Welcome to my GitHub profile! I'm a **Full Stack Developer** passionate about building innovative solutions that solve real-world problems. I love crafting seamless user experiences with modern frontend technologies while architecting robust backend systems.
 
